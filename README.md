@@ -1,5 +1,7 @@
 # Flappy
 
+**[Live demo](https://surya0901.github.io/flappy/)**
+
 A Flappy Bird style game in Phaser 3. Tap or press space to flap, thread the gaps, and the gaps get narrower as you score.
 
 ![Start screen, mid game, and game over](docs/game.png)
